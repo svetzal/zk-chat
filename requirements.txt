@@ -33,8 +33,6 @@ attrs==26.1.0
     #   jsonschema
     #   jsonschema-path
     #   referencing
-authlib==1.9.5
-    # via fastmcp-slim
 bcrypt==5.0.0
     # via chromadb
 beartype==0.22.9 ; python_full_version < '3.15'
@@ -74,7 +72,6 @@ colorama==0.4.6
     #   typer
 cryptography==50.0.1
     # via
-    #   authlib
     #   joserfc
     #   pyjwt
 cyclopts==5.0.0
@@ -91,11 +88,11 @@ email-validator==2.3.0
     # via pydantic
 exceptiongroup==1.3.1
     # via fastmcp-slim
-fastmcp==4.2.0
+fastmcp==4.2.8
     # via zk-chat
-fastmcp-slim==4.2.0
+fastmcp-slim==4.2.8
     # via fastmcp
-filelock==4.2.1
+filelock==4.3.0
     # via
     #   huggingface-hub
     #   mojentic
@@ -159,9 +156,7 @@ jiter==0.17.0
     #   anthropic
     #   openai
 joserfc==1.7.6
-    # via
-    #   authlib
-    #   fastmcp-slim
+    # via fastmcp-slim
 jsonref==1.1.0
     # via fastmcp-slim
 jsonschema==4.26.0
@@ -238,7 +233,7 @@ opentelemetry-sdk==1.45.2
     #   opentelemetry-exporter-otlp-proto-grpc
 opentelemetry-semantic-conventions==0.66b2
     # via opentelemetry-sdk
-orjson==3.12.0
+orjson==3.11.9
     # via chromadb
 overrides==7.7.0
     # via chromadb
@@ -300,20 +295,20 @@ pypika==0.51.1
     # via chromadb
 pyproject-hooks==1.3.3
     # via build
-pyside6==6.12.0
+pyside6==6.12.1
     # via zk-chat
-pyside6-addons==6.12.0
+pyside6-addons==6.12.1
     # via
     #   pyside6
     #   pyside6-webengine
-pyside6-essentials==6.12.0
+pyside6-essentials==6.12.1
     # via
     #   pyside6
     #   pyside6-addons
     #   pyside6-pdf
-pyside6-pdf==6.12.0.140
+pyside6-pdf==6.12.1.140
     # via pyside6
-pyside6-webengine==6.12.0.140
+pyside6-webengine==6.12.1.140
     # via pyside6
 python-dateutil==2.9.0.post0
     # via kubernetes
@@ -330,7 +325,7 @@ pytz==2026.4
     # via mojentic
 pywin32==312 ; sys_platform == 'win32'
     # via mcp
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   chromadb
     #   fastmcp-slim
@@ -372,7 +367,7 @@ serpapi==1.1.2
     # via mojentic
 shellingham==1.5.4
     # via typer
-shiboken6==6.12.0
+shiboken6==6.12.1
     # via pyside6-essentials
 six==1.17.0
     # via
@@ -405,7 +400,7 @@ truststore==0.10.4 ; sys_platform != 'emscripten'
     # via
     #   httpcore2
     #   httpx2
-typer==0.29.1
+typer==0.29.3
     # via
     #   chromadb
     #   zk-chat

@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Moved transitive dependency `orjson` (via `chromadb`) from 3.12.0 to 3.11.9 to remediate
+  PYSEC-2026-4404 (GHSA-gxwc-9pfr-x84p, heap buffer overflow in `orjson.dumps()`). OSV lists only
+  3.12.0 and 3.13.0 as affected, and 3.13.0 is the latest release on PyPI, so no fixed release exists yet.
+  A `[tool.uv]` constraint excludes the two affected versions and still allows a future patched release.
+  `requirements.txt` was regenerated from `uv.lock`, which also syncs it with earlier lockfile-only updates.
+
 ### Fixed
 
 - Installed Qt system libraries and configured `QT_QPA_PLATFORM=offscreen` in the CI validation job

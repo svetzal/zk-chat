@@ -39,6 +39,12 @@ dev = [
 requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
+[tool.uv]
+# orjson (transitive via chromadb) 3.12.0 and 3.13.0 are affected by PYSEC-2026-4404
+# (GHSA-gxwc-9pfr-x84p); OSV lists no fixed release as of 2026-12-11, so exclude
+# the affected versions while still allowing a future patched release.
+constraint-dependencies = ["orjson!=3.12.0,!=3.13.0"]
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["zk_chat", "zk_chat.*"]
