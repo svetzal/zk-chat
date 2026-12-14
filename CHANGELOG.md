@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Upgraded Mojentic from 3.0.0 to 4.0.0 (`mojentic>=4.0,<5`). With the OpenAI gateway, chats now use
+  OpenAI's Responses API, so its newer reasoning models can use zk-chat's tools. Requests to OpenAI no
+  longer set a temperature, because those models reject one.
+
 ### Security
 
 - Moved transitive dependency `orjson` (via `chromadb`) from 3.12.0 to 3.11.9 to remediate
