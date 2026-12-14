@@ -181,6 +181,12 @@ mcp-types==2.3.0
     #   mcp
 mdurl==0.1.2
     # via markdown-it-py
+meteorjson==3.13.0
+    # via
+    #   meteorjson-orjson
+    #   zk-chat
+meteorjson-orjson==0.1.0
+    # via meteorjson
 mmh3==5.3.0
     # via chromadb
 mojentic==4.0.0
@@ -235,8 +241,6 @@ opentelemetry-sdk==1.45.2
     #   opentelemetry-exporter-otlp-proto-grpc
 opentelemetry-semantic-conventions==0.66b2
     # via opentelemetry-sdk
-orjson==3.11.9
-    # via chromadb
 overrides==7.7.0
     # via chromadb
 packaging==26.3

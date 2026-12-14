@@ -15,11 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
-- Moved transitive dependency `orjson` (via `chromadb`) from 3.12.0 to 3.11.9 to remediate
-  PYSEC-2026-4404 (GHSA-gxwc-9pfr-x84p, heap buffer overflow in `orjson.dumps()`). OSV lists only
-  3.12.0 and 3.13.0 as affected, and 3.13.0 is the latest release on PyPI, so no fixed release exists yet.
-  A `[tool.uv]` constraint excludes the two affected versions and still allows a future patched release.
-  `requirements.txt` was regenerated from `uv.lock`, which also syncs it with earlier lockfile-only updates.
+- Replaced transitive dependency `orjson` with `meteorjson`, Trail of Bits' patched drop-in fork, to
+  resolve PYSEC-2026-4403, -4404, -4405 and -4406. No `orjson` release fixes them. `orjson` comes in
+  through `chromadb`, and `meteorjson[orjson]` serves that import. pip still installs `orjson` beside
+  it, but `import orjson` loads `meteorjson` there too.
 
 ### Fixed
 

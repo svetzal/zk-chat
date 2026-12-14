@@ -20,6 +20,7 @@ dependencies = [
     "rich>=15.0.0",
     "typer>=0.29.0",
     "fastmcp>=4.0.8,<5.0.0",
+    "meteorjson[orjson]>=3.13.0,<4",
 ]
 
 [project.optional-dependencies]
@@ -40,10 +41,12 @@ requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.uv]
-# orjson (transitive via chromadb) 3.12.0 and 3.13.0 are affected by PYSEC-2026-4404
-# (GHSA-gxwc-9pfr-x84p); OSV lists no fixed release as of 2026-12-11, so exclude
-# the affected versions while still allowing a future patched release.
-constraint-dependencies = ["orjson!=3.12.0,!=3.13.0"]
+# Every orjson release chromadb accepts is affected by at least one of PYSEC-2026-4403,
+# -4404, -4405 and -4406, and none has a fix (checked 2026-12-14). chromadb imports orjson
+# unconditionally, so exclude it and let meteorjson[orjson], Trail of Bits' patched fork,
+# serve `import orjson`. Trail of Bits maintains the fork until 2027-05-31. Remove both once
+# a fixed orjson is released or chromadb drops it.
+exclude-dependencies = ["orjson"]
 
 [tool.setuptools.packages.find]
 where = ["."]
