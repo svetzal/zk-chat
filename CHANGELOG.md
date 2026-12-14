@@ -22,6 +22,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Upgraded dev dependency `pymdown-extensions` from 13.1.2 to 14.0 (no code or `mkdocs.yml` changes required).
+  14.0 requires `markdown` >= 3.11.0, so `markdown` moves from 3.10.3 to 3.11.4. `uv.lock` keeps
+  `pymdown-extensions` 12.3 and `markdown` 3.10.3 for Python 3.11.0–3.11.4.
 - Upgraded `mojentic` from 2.1.0 to 3.0.0. mojentic 3.0 no longer sends default temperature,
   context window or output limit, so zk-chat now passes a shared `CompletionConfig`
   (`temperature=1.0`, `num_ctx=32768`, `max_tokens=16384`) to its chat sessions and direct LLM calls.
