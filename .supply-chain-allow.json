@@ -3,63 +3,63 @@
   "allowed": [
     {
       "cve": "PYSEC-2026-311",
-      "reason": "Pre-authentication code injection via the ChromaDB HTTP server (malicious model repository with trust_remote_code). Aliases: CVE-2026-45829, GHSA-f4j7-r4q5-qw2c. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Pre-authentication code injection via the ChromaDB HTTP server (malicious model repository with trust_remote_code). Aliases: CVE-2026-45829, GHSA-f4j7-r4q5-qw2c. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "CVE-2026-45829",
-      "reason": "Pre-authentication code injection via the ChromaDB HTTP server (malicious model repository with trust_remote_code). Aliases: PYSEC-2026-311, GHSA-f4j7-r4q5-qw2c. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Pre-authentication code injection via the ChromaDB HTTP server (malicious model repository with trust_remote_code). Aliases: PYSEC-2026-311, GHSA-f4j7-r4q5-qw2c. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "GHSA-f4j7-r4q5-qw2c",
-      "reason": "Pre-authentication code injection via the ChromaDB HTTP server (malicious model repository with trust_remote_code). Aliases: PYSEC-2026-311, CVE-2026-45829. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Pre-authentication code injection via the ChromaDB HTTP server (malicious model repository with trust_remote_code). Aliases: PYSEC-2026-311, CVE-2026-45829. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "PYSEC-2026-3813",
-      "reason": "Cross-tenant read/write for authenticated users of the ChromaDB HTTP server. Aliases: CVE-2026-45830, GHSA-2wm9-hf6c-p5cr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Cross-tenant read/write for authenticated users of the ChromaDB HTTP server. Aliases: CVE-2026-45830, GHSA-2wm9-hf6c-p5cr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "CVE-2026-45830",
-      "reason": "Cross-tenant read/write for authenticated users of the ChromaDB HTTP server. Aliases: PYSEC-2026-3813, GHSA-2wm9-hf6c-p5cr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Cross-tenant read/write for authenticated users of the ChromaDB HTTP server. Aliases: PYSEC-2026-3813, GHSA-2wm9-hf6c-p5cr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "GHSA-2wm9-hf6c-p5cr",
-      "reason": "Cross-tenant read/write for authenticated users of the ChromaDB HTTP server. Aliases: PYSEC-2026-3813, CVE-2026-45830. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Cross-tenant read/write for authenticated users of the ChromaDB HTTP server. Aliases: PYSEC-2026-3813, CVE-2026-45830. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "PYSEC-2026-3814",
-      "reason": "Authenticated code injection via the ChromaDB HTTP server's tenant API with trust_remote_code. Aliases: CVE-2026-45833, GHSA-36p7-vc44-83pf. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Authenticated code injection via the ChromaDB HTTP server's tenant API with trust_remote_code. Aliases: CVE-2026-45833, GHSA-36p7-vc44-83pf. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "CVE-2026-45833",
-      "reason": "Authenticated code injection via the ChromaDB HTTP server's tenant API with trust_remote_code. Aliases: PYSEC-2026-3814, GHSA-36p7-vc44-83pf. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Authenticated code injection via the ChromaDB HTTP server's tenant API with trust_remote_code. Aliases: PYSEC-2026-3814, GHSA-36p7-vc44-83pf. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "GHSA-36p7-vc44-83pf",
-      "reason": "Authenticated code injection via the ChromaDB HTTP server's tenant API with trust_remote_code. Aliases: PYSEC-2026-3814, CVE-2026-45833. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "Authenticated code injection via the ChromaDB HTTP server's tenant API with trust_remote_code. Aliases: PYSEC-2026-3814, CVE-2026-45833. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "PYSEC-2026-3815",
-      "reason": "SimpleRBACAuthorizationProvider on the ChromaDB HTTP server ignores tenant/database/collection scope. Aliases: CVE-2026-45831, GHSA-xph7-9rjv-w5fr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "SimpleRBACAuthorizationProvider on the ChromaDB HTTP server ignores tenant/database/collection scope. Aliases: CVE-2026-45831, GHSA-xph7-9rjv-w5fr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "CVE-2026-45831",
-      "reason": "SimpleRBACAuthorizationProvider on the ChromaDB HTTP server ignores tenant/database/collection scope. Aliases: PYSEC-2026-3815, GHSA-xph7-9rjv-w5fr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "SimpleRBACAuthorizationProvider on the ChromaDB HTTP server ignores tenant/database/collection scope. Aliases: PYSEC-2026-3815, GHSA-xph7-9rjv-w5fr. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     },
     {
       "cve": "GHSA-xph7-9rjv-w5fr",
-      "reason": "SimpleRBACAuthorizationProvider on the ChromaDB HTTP server ignores tenant/database/collection scope. Aliases: PYSEC-2026-3815, CVE-2026-45831. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
-      "expires": "2026-12-24"
+      "reason": "SimpleRBACAuthorizationProvider on the ChromaDB HTTP server ignores tenant/database/collection scope. Aliases: PYSEC-2026-3815, CVE-2026-45831. zk-chat uses chromadb only as the embedded chromadb.PersistentClient (zk_chat/chroma_gateway.py) and never starts the Chroma HTTP server, so this attack surface does not exist. Accepted by Stacey 2026-09-25, renewed 2026-12-21. chromadb 1.5.9 is the latest release and OSV records it as last_affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
     }
   ]
 }
