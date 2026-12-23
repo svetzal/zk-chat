@@ -2218,7 +2218,7 @@ wheels = [
 
 [[package]]
 name = "mojentic"
-version = "4.0.0"
+version = "4.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anthropic" },
@@ -2239,9 +2239,9 @@ dependencies = [
     { name = "urllib3" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a9/26/5b4989d5dd8b5835b70f8b50515ee73d78712622ac8adb16db7dcce2e2e8/mojentic-4.0.0.tar.gz", hash = "sha256:e8067dad6654963395c9f5c086ca168b2aa32a44b26486b67e5146c1d910b8b1", size = 338030, upload-time = "2026-12-14T21:46:36.735Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9c/21/dd686205e292dae0dcbea3f26763f73d53030c6e421e521e620afa847e02/mojentic-4.0.1.tar.gz", hash = "sha256:cff96061c958ac78fa7852084e2c31313235678a499e231eb7451e374d0ce305", size = 349651, upload-time = "2026-12-22T23:52:25.17Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/03/00/93d9c8855dbee3b191ef65925079540e8d3549ae6781218da9003183cf12/mojentic-4.0.0-py3-none-any.whl", hash = "sha256:6c73e8673ba7602c6980a57f2e5b64b633325d1c8d279d9c82a7823fac315fee", size = 445554, upload-time = "2026-12-14T21:46:35.077Z" },
+    { url = "https://files.pythonhosted.org/packages/07/e5/eb92d6f9fe297f92ed60c8fe0b2468444800f7ebe4d8169cad23a4cf6bd6/mojentic-4.0.1-py3-none-any.whl", hash = "sha256:5b540683aff850c77dd5ec33b3c4eff90b2483c4b08268de3b1a7bf110486a67", size = 461120, upload-time = "2026-12-22T23:52:23.846Z" },
 ]
 
 [[package]]
